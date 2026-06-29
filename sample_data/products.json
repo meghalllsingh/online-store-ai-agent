@@ -1,0 +1,19 @@
+[
+  {
+    "product_id": "P101",
+    "name": "Nike Running Shoes",
+    "price": 3500
+  },
+
+  {
+    "product_id": "P102",
+    "name": "Adidas Running Shoes",
+    "price": 4200
+  },
+
+  {
+    "product_id": "P103",
+    "name": "Budget Running Shoes",
+    "price": 2500
+  }
+]
